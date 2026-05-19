@@ -20,10 +20,10 @@
     "devDependencies": {
         "@electron/asar": "^3.2.1",
         "copy-webpack-plugin": "^12.0.2",
-        "electron": "^21.1.0",
+        "electron": "^39.8.5",
         "electron-builder": "^25.1.8",
         "electron-webpack": "^2.8.2",
-        "webpack": "^5.75.0"
+        "webpack": "^5.104.1"
     },
     "dependencies": {
         "electron-log": "^4.4.8",
